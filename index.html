@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web de Imágenes</title>
+    <style>
+        /* Asegurando que la página sea responsiva */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden; /* Evita el desplazamiento horizontal */
+        }
+
+        /* Estilo de la promoción como imagen en la parte superior */
+        .promocion {
+            background-color: #ff5722; /* Fondo naranja más intenso */
+            color: white;
+            font-size: 2.5vw; /* Fuente más pequeña */
+            font-weight: bold;
+            padding: 4px 8px; /* Padding más pequeño */
+            white-space: nowrap;
+            text-align: center;
+            width: auto; /* Ajusta el fondo al tamaño del texto */
+            position: relative;
+            z-index: 1;
+            overflow: hidden; /* Oculta cualquier parte del texto que se desplace fuera de la caja */
+        }
+
+        /* Animación para mover el texto de un lado a otro */
+        .promocion p {
+            animation: moverTexto 10s linear infinite; /* Animación para mover el texto */
+            margin: 0;
+        }
+
+        @keyframes moverTexto {
+            0% {
+                transform: translateX(100%); /* Empieza fuera de la pantalla a la derecha */
+            }
+            50% {
+                transform: translateX(-100%); /* Mueve el texto completamente hacia la izquierda */
+            }
+            100% {
+                transform: translateX(100%); /* Regresa el texto fuera de la pantalla a la derecha */
+            }
+        }
+
+        /* Estilo para las imágenes debajo de la portada */
+        .imagen {
+            margin: 0;
+            padding: 0;
+            display: block;
+            width: 100%;
+            position: relative; /* Para que el enlace cubra toda la imagen */
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: none;
+            margin: 0;
+        }
+
+        /* Estilo para la zona clickeable (sin texto) encima de las imágenes 1 y 4 */
+        .zona-boton {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: transparent; /* Fondo transparente */
+            cursor: pointer; /* Cambio de cursor al pasar por encima */
+            text-decoration: none; /* Sin subrayado en el texto */
+        }
+
+        /* Asegurando que la animación sea responsiva en dispositivos móviles */
+        @media (max-width: 768px) {
+            .promocion {
+                font-size: 5vw; /* Fuente más grande en pantallas más pequeñas */
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Promoción como imagen en la parte superior (portada) con movimiento -->
+    <div class="promocion">
+        <p>¡60% de descuento! ¡Solo por tiempo limitado!</p>
+    </div>
+
+    <!-- Imagen 1 con la zona clickeable encima -->
+    <div class="imagen">
+        <img src="imagen1.jpg" alt="Imagen 1">
+        <!-- Zona clickeable encima de la primera imagen que redirige a un enlace -->
+        <a href="https://wa.link/q36f8s" class="zona-boton"></a>
+    </div>
+
+    <!-- Imagen 2 sin zona clickeable -->
+    <div class="imagen">
+        <img src="imagen2.jpg" alt="Imagen 2">
+    </div>
+
+    <!-- Imagen 3 sin zona clickeable -->
+    <div class="imagen">
+        <img src="imagen3.jpg" alt="Imagen 3">
+    </div>
+
+    <!-- Imagen 4 con la zona clickeable encima -->
+    <div class="imagen">
+        <img src="imagen4.jpg" alt="Imagen 4">
+        <!-- Zona clickeable encima de la cuarta imagen que redirige a un enlace -->
+        <a href="https://wa.link/q36f8s" class="zona-boton"></a>
+    </div>
+
+</body>
+</html>
+
+
